@@ -19,7 +19,7 @@ Gautam, S., Rijal, S., Shao, Y., Regmi, S., Galappaththi, E., Kochersberger, K. 
 | `code/analysis/` | Python scripts for every statistic, table and figure in the paper. |
 | `revision_checks/` | Earth Engine code only for the checks the UHI Analyzer does not offer (see below). |
 | `results/` | Trend tables, Table 1/2 inputs, robustness table, valid-observation counts, covariates. |
-| `figures/` | Figures in the manuscript and supplement. |
+| `figures/` | Figures in the manuscript. |
 
 ## Baseline configuration (UHI Analyzer options)
 
