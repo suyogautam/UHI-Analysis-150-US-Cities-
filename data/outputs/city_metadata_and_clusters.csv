@@ -1,0 +1,151 @@
+Sheet,City,State,Region,CitySize,Hydroclimate,lat,lon,State_cluster,Grid_5deg_cluster,Grid_5deg_shift_cluster
+Abilene,Abilene,Texas,Southwest,Small,Semi-Arid,32.4487,-99.7331,0,0,0
+Akron,Akron,Ohio,Midwest,Small,Humid Continental,41.0814,-81.519,1,1,1
+Albany,Albany,New York,Northeast,Small,Humid Continental,42.6526,-73.7562,2,2,2
+Albuquerque,Albuquerque,New Mexico,Southwest,Medium,Semi-Arid,35.0844,-106.6504,3,3,3
+Allentown,Allentown,Pennsylvania,Northeast,Small,Humid Continental,40.6084,-75.4902,4,4,4
+Amarillo,Amarillo,Texas,Southwest,Small,Semi-Arid Steppe,35.222,-101.8313,0,5,5
+Atlanta,Atlanta,Georgia,Southeast,Large,Humid Subtropical,33.749,-84.388,5,6,6
+Atlantic City,Atlantic City,New Jersey,Northeast,Small,Humid Subtropical,39.3643,-74.4229,6,7,4
+Austin,Austin,Texas,Southwest,Large,Humid Subtropical,30.2672,-97.7431,0,0,0
+Bakersfield,Bakersfield,California,West,Medium,Semi-Arid,35.3733,-119.0187,7,8,7
+Baltimore,Baltimore,Maryland,Northeast,Large,Humid Subtropical,39.2904,-76.6122,8,9,4
+Bangor,Bangor,Maine,Northeast,Small,Humid Continental,44.8012,-68.7778,9,10,8
+Beaumont,Beaumont,Texas,Southwest,Medium,Humid Subtropical,30.0802,-94.1266,0,11,9
+Billings,Billings,Montana,West,Small,Semi-Arid,45.7833,-108.5007,10,12,10
+Binghamton,Binghamton,New York,Northeast,Small,Humid Continental,42.0987,-75.918,2,4,4
+Birmingham,Birmingham,Alabama,Southeast,Medium,Humid Subtropical,33.5186,-86.8025,11,13,6
+Bismarck,Bismarck,North Dakota,Midwest,Small,Semi-Arid,46.8083,-100.7837,12,14,11
+Blacksburg,Blacksburg,Virginia,Southeast,Small,Humid Subtropical,37.2296,-80.4139,13,15,12
+Boise,Boise,Idaho,West,Medium,Semi-Arid,43.615,-116.2023,14,16,13
+Boston,Boston,Massachusetts,Northeast,Large,Humid Continental,42.3601,-71.0589,15,2,14
+Bridgeport,Bridgeport,Connecticut,Northeast,Medium,Humid Continental,41.1865,-73.1952,16,2,4
+Brownsville,Brownsville,Texas,Southwest,Medium,Humid Subtropical,25.9017,-97.4975,0,17,15
+Buffalo,Buffalo,New York,Northeast,Medium,Humid Continental,42.8864,-78.8784,2,4,16
+Burlington,Burlington,Vermont,Northeast,Small,Humid Continental,44.4759,-73.2121,17,2,2
+Charleston,Charleston,West Virginia,Southeast,Small,Humid Continental,38.3498,-81.6326,18,15,1
+Charlotte,Charlotte,North Carolina,Southeast,Large,Humid Subtropical,35.2271,-80.8431,19,15,12
+Cheyenne,Cheyenne,Wyoming,West,Small,Semi-Arid,41.14,-104.8202,20,18,17
+Chicago,Chicago,Illinois,Midwest,Large,Humid Continental,41.8781,-87.6298,21,19,18
+Cincinnati,Cincinnati,Ohio,Midwest,Large,Humid Continental,39.1031,-84.512,1,15,19
+Cleveland,Cleveland,Ohio,Midwest,Large,Humid Continental,41.4993,-81.6944,1,1,1
+Colorado Springs,Colorado Springs,Colorado,West,Medium,Semi-Arid,38.8339,-104.8214,22,5,17
+Columbia,Columbia,Missouri,Midwest,Small,Humid Continental,38.9517,-92.3341,23,20,18
+Columbus,Columbus,Ohio,Midwest,Large,Humid Continental,39.9612,-82.9988,1,15,19
+Corpus Christi,Corpus Christi,Texas,Southwest,Medium,Humid Subtropical,27.8006,-97.3964,0,17,9
+Dallas,Dallas,Texas,Southwest,Large,Humid Subtropical,32.7767,-96.797,0,0,20
+Dayton,Dayton,Ohio,Midwest,Small,Humid Continental,39.7589,-84.1916,1,15,19
+Denver,Denver,Colorado,West,Large,Semi-Arid,39.7392,-104.9903,22,5,17
+Des Moines,Des Moines,Iowa,Midwest,Medium,Humid Continental,41.5868,-93.6091,24,21,21
+Detroit,Detroit,Michigan,Midwest,Large,Humid Continental,42.3314,-83.0458,25,1,19
+Duluth,Duluth,Minnesota,Midwest,Small,Humid Continental,46.7867,-92.1005,26,22,22
+El Paso,El Paso,Texas,Southwest,Medium,Hot Desert,31.7619,-106.485,0,23,23
+Enid,Enid,Oklahoma,Southwest,Small,Continental,36.3956,-97.8784,27,24,5
+Erie,Erie,Pennsylvania,Northeast,Medium,Humid Continental,42.1292,-80.0851,4,1,1
+Eugene,Eugene,Oregon,West,Small,Marine West Coast,44.0521,-123.0868,28,25,24
+Fargo,Fargo,North Dakota,Midwest,Small,Humid Continental,46.8772,-96.7898,12,26,25
+Fayetteville,Fayetteville,Arkansas,Southeast,Medium,Humid Subtropical,36.0626,-94.1574,29,20,20
+Flagstaff,Flagstaff,Arizona,Southwest,Small,Semi-Arid,35.1983,-111.6513,30,27,26
+Fort Collins,Fort Collins,Colorado,West,Medium,Semi-Arid,40.5853,-105.0844,22,28,17
+Fort Wayne,Fort Wayne,Indiana,Midwest,Medium,Humid Continental,41.0793,-85.1394,31,19,19
+Fort Worth,Fort Worth,Texas,Southwest,Large,Humid Subtropical,32.7555,-97.3308,0,0,20
+Fresno,Fresno,California,West,Medium,Semi-Arid,36.7378,-119.7871,7,8,7
+Grand Rapids,Grand Rapids,Michigan,Midwest,Medium,Humid Continental,42.9634,-85.6681,25,19,27
+Green Bay,Green Bay,Wisconsin,Midwest,Medium,Humid Continental,44.5133,-88.0198,32,19,22
+Greensboro,Greensboro,North Carolina,Southeast,Medium,Humid Subtropical,36.0726,-79.792,19,9,12
+Greenville,Greenville,South Carolina,Southeast,Small,Humid Subtropical,34.8526,-82.394,33,6,12
+Harrisburg,Harrisburg,Pennsylvania,Northeast,Small,Humid Continental,40.2732,-76.8867,4,4,4
+Hartford,Hartford,Connecticut,Northeast,Medium,Humid Continental,41.7658,-72.6851,16,2,4
+Houston,Houston,Texas,Southwest,Large,Humid Subtropical,29.7604,-95.3698,0,17,9
+Huntsville,Huntsville,Alabama,Southeast,Medium,Humid Subtropical,34.7304,-86.5861,11,13,6
+Indianapolis,Indianapolis,Indiana,Midwest,Large,Humid Continental,39.7684,-86.1581,31,29,19
+Jackson,Jackson,Mississippi,Southeast,Medium,Humid Subtropical,32.2988,-90.1848,34,11,28
+Jacksonville,Jacksonville,Florida,Southeast,Large,Humid Subtropical,30.3322,-81.6557,35,6,29
+Jersey City,Jersey City,New Jersey,Northeast,Large,Humid Continental,40.7282,-74.0776,6,2,4
+Kansas City,Kansas City,Missouri,Midwest,Large,Humid Continental,39.0997,-94.5786,23,20,21
+Kennewick,Kennewick,Washington,West,Medium,Semi-Arid,46.2112,-119.1372,36,30,30
+Killeen,Killeen,Texas,Southwest,Medium,Humid Subtropical,31.1171,-97.7278,0,0,0
+Knoxville,Knoxville,Tennessee,Southeast,Medium,Humid Subtropical,35.9606,-83.9207,37,15,6
+Lansing,Lansing,Michigan,Midwest,Medium,Humid Continental,42.7325,-84.5555,25,1,27
+Laredo,Laredo,Texas,Southwest,Medium,Semi-Arid,27.5306,-99.5075,0,17,0
+Las Cruces,Las Cruces,New Mexico,Southwest,Medium,Hot Desert,32.3199,-106.7637,3,23,23
+Las Vegas,Las Vegas,Nevada,West,Large,Hot Desert,36.1699,-115.1398,38,8,31
+Lawton,Lawton,Oklahoma,Southwest,Small,Humid Subtropical,34.6036,-98.3903,27,0,5
+Lincoln,Lincoln,Nebraska,Midwest,Medium,Humid Continental,40.8136,-96.7026,39,31,21
+Little Rock,Little Rock,Arkansas,Southeast,Medium,Humid Subtropical,34.7465,-92.2896,29,11,32
+Los Angeles,Los Angeles,California,West,Large,Mediterranean,34.0522,-118.2437,7,32,7
+Louisville,Louisville,Kentucky,Southeast,Large,Humid Subtropical,38.2527,-85.7585,40,29,19
+Lubbock,Lubbock,Texas,Southwest,Small,Semi-Arid Steppe,33.5779,-101.8552,0,33,5
+Madison,Madison,Wisconsin,Midwest,Medium,Humid Continental,43.0731,-89.4012,32,19,22
+Maine Portland,Portland,Maine,Northeast,Small,Humid Continental,43.6591,-70.2553,9,2,8
+Manchester,Manchester,New Hampshire,Northeast,Medium,Humid Continental,42.9956,-71.4548,41,2,8
+Massachusetts Springfield,Springfield,Massachusetts,Northeast,Medium,Humid Continental,42.1015,-72.5898,15,2,4
+McAllen,McAllen,Texas,Southwest,Medium,Semi-Arid,26.2034,-98.23,0,17,33
+Medford,Medford,Oregon,West,Small,Mediterranean,42.3265,-122.8756,28,25,34
+Memphis,Memphis,Tennessee,Southeast,Large,Humid Subtropical,35.1495,-90.049,37,20,32
+Miami,Miami,Florida,Southeast,Large,Tropical Humid,25.7617,-80.1918,35,34,35
+Midland,Midland,Texas,Southwest,Small,Semi-Arid,31.9973,-102.0779,0,33,0
+Milwaukee,Milwaukee,Wisconsin,Midwest,Large,Humid Continental,43.0389,-87.9065,32,19,22
+Minneapolis,Minneapolis,Minnesota,Midwest,Large,Humid Continental,44.9778,-93.265,26,21,25
+Missoula,Missoula,Montana,West,Small,Continental,46.8721,-113.9966,10,35,13
+Montgomery,Montgomery,Alabama,Southeast,Medium,Humid Subtropical,32.3668,-86.3,11,13,36
+Nashville,Nashville,Tennessee,Southeast,Large,Humid Subtropical,36.1627,-86.7816,37,29,6
+New Haven,New Haven,Connecticut,Northeast,Medium,Humid Continental,41.3083,-72.9279,16,2,4
+New Orleans,New Orleans,Louisiana,Southeast,Medium,Humid Subtropical,29.9511,-90.0715,42,36,28
+New York,New York,New York,Northeast,Large,Humid Continental,40.7128,-74.006,2,2,4
+Newark,Newark,New Jersey,Northeast,Large,Humid Continental,40.7357,-74.1724,6,2,4
+North Carolina Greenville,Greenville,North Carolina,Southeast,Small,Humid Subtropical,35.6127,-77.3664,19,9,37
+Oklahoma City,Oklahoma City,Oklahoma,Southwest,Medium,Continental,35.4676,-97.5164,27,24,5
+Omaha,Omaha,Nebraska,Midwest,Medium,Humid Continental,41.2565,-95.9345,39,31,21
+Orlando,Orlando,Florida,Southeast,Large,Humid Subtropical,28.5383,-81.3792,35,34,29
+Peoria,Peoria,Illinois,Midwest,Medium,Humid Continental,40.6936,-89.589,21,19,18
+Philadelphia,Philadelphia,Pennsylvania,Northeast,Large,Humid Continental,39.9526,-75.1652,4,9,4
+Phoenix,Phoenix,Arizona,Southwest,Large,Hot Desert,33.4484,-112.074,30,37,26
+Pittsburgh,Pittsburgh,Pennsylvania,Northeast,Large,Humid Continental,40.4406,-79.9959,4,4,1
+Portland,Portland,Oregon,West,Medium,Marine West Coast,45.5152,-122.6765,28,38,24
+Prescott,Prescott,Arizona,Southwest,Small,Semi-Arid,34.54,-112.4685,30,37,26
+Providence,Providence,Rhode Island,Northeast,Medium,Humid Continental,41.824,-71.4128,43,2,14
+Provo,Provo,Utah,West,Small,Semi-Arid,40.2338,-111.6585,44,39,38
+Pueblo,Pueblo,Colorado,West,Small,Semi-Arid,38.2544,-104.6091,22,5,17
+Raleigh,Raleigh,North Carolina,Southeast,Large,Humid Subtropical,35.7796,-78.6382,19,9,12
+Rapid City,Rapid City,South Dakota,Midwest,Small,Semi-Arid,44.0805,-103.231,45,18,39
+Reno,Reno,Nevada,West,Medium,Semi-Arid,39.5296,-119.8138,38,8,40
+Richmond,Richmond,Virginia,Southeast,Medium,Humid Subtropical,37.5407,-77.436,13,9,4
+Roanoke,Roanoke,Virginia,Southeast,Small,Humid Subtropical,37.271,-79.9414,13,9,12
+Rochester,Rochester,New York,Northeast,Medium,Humid Continental,43.1566,-77.6109,2,4,16
+Roswell,Roswell,New Mexico,Southwest,Small,Semi-Arid,33.3943,-104.523,3,33,3
+Sacramento,Sacramento,California,West,Medium,Mediterranean,38.5816,-121.4944,7,40,40
+Salem,Salem,Oregon,West,Small,Marine West Coast,44.9429,-123.0351,28,25,24
+Salt Lake City,Salt Lake City,Utah,West,Medium,Semi-Arid,40.7608,-111.891,44,39,38
+San Antonio,San Antonio,Texas,Southwest,Large,Humid Subtropical,29.4241,-98.4936,0,17,0
+San Diego,San Diego,California,West,Large,Mediterranean,32.7157,-117.1611,7,32,31
+San Francisco,San Francisco,California,West,Large,Mediterranean,37.7749,-122.4194,7,40,40
+San Jose,San Jose,California,West,Large,Mediterranean,37.3382,-121.8863,7,40,7
+Santa Fe,Santa Fe,New Mexico,Southwest,Small,Semi-Arid,35.687,-105.9378,3,3,3
+Santa Rosa,Santa Rosa,California,West,Small,Mediterranean,38.4404,-122.7141,7,40,34
+Savannah,Savannah,Georgia,Southeast,Medium,Humid Subtropical,32.0809,-81.0998,5,6,29
+Scranton,Scranton,Pennsylvania,Northeast,Medium,Humid Continental,41.4089,-75.6624,4,4,4
+Seattle,Seattle,Washington,West,Large,Marine West Coast,47.6062,-122.3321,36,38,41
+Sioux Falls,Sioux Falls,South Dakota,Midwest,Small,Humid Continental,43.5446,-96.7311,45,31,25
+South Carolina Charleston,Charleston,South Carolina,Southeast,Medium,Humid Subtropical,32.7765,-79.9311,33,41,12
+South Carolina Columbia,Columbia,South Carolina,Southeast,Medium,Humid Subtropical,34.0007,-81.0348,33,6,12
+Spokane,Spokane,Washington,West,Medium,Semi-Arid,47.6588,-117.426,36,30,42
+Springfield,Springfield,Missouri,Midwest,Medium,Humid Subtropical,37.2089,-93.2923,23,20,20
+St. Louis,St. Louis,Missouri,Midwest,Large,Humid Subtropical,38.627,-90.1994,23,20,18
+State College,State College,Pennsylvania,Northeast,Small,Humid Continental,40.7934,-77.86,4,4,1
+Stockton,Stockton,California,West,Large,Mediterranean,37.9577,-121.2908,7,40,40
+Syracuse,Syracuse,New York,Northeast,Small,Humid Continental,43.0481,-76.1474,2,4,2
+Tacoma,Tacoma,Washington,West,Medium,Marine West Coast,47.2529,-122.4443,36,38,30
+Tampa,Tampa,Florida,Southeast,Large,Humid Subtropical,27.9506,-82.4572,35,34,29
+Toledo,Toledo,Ohio,Midwest,Medium,Humid Continental,41.6528,-83.5552,1,1,19
+Trenton,Trenton,New Jersey,Northeast,Small,Humid Subtropical,40.2171,-74.7429,6,2,4
+Tucson,Tucson,Arizona,Southwest,Medium,Hot Desert,32.2226,-110.9747,30,37,43
+Tulsa,Tulsa,Oklahoma,Southwest,Medium,Continental,36.154,-95.9928,27,24,20
+Tyler,Tyler,Texas,Southwest,Medium,Humid Subtropical,32.3513,-95.3011,0,0,9
+Virginia Beach,Virginia Beach,Virginia,Southeast,Large,Humid Subtropical,36.8529,-75.978,13,9,37
+Washington,Washington,District of Columbia,Southeast,Large,Humid Subtropical,38.9072,-77.0369,46,9,4
+Wichita,Wichita,Kansas,Midwest,Medium,Humid Subtropical,37.6872,-97.3301,47,24,21
+Wilmington,Wilmington,Delaware,Northeast,Small,Humid Subtropical,39.7447,-75.5466,48,9,4
+Worcester,Worcester,Massachusetts,Northeast,Medium,Humid Continental,42.2626,-71.8023,15,2,14
+Yakima,Yakima,Washington,West,Small,Semi-Arid,46.6021,-120.5059,36,38,30
+Yuma,Yuma,Arizona,Southwest,Small,Hot Desert,32.6927,-114.6277,30,37,31
